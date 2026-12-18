@@ -10,5 +10,3 @@ On all 3,080 held-out BANKING77 examples, macro-F1 was 0.9074 for the TF-IDF bas
 - [Inspect core source](training-engine.py) directly on GitHub. This file is a preview; use the bundle for the full tree and dependencies.
 - [Inspect the verification evidence](MODEL_CARD.md).
 - [Business case and smallest paid pilot](BUSINESS_VALUE.md).
-
-Independent, AI-assisted portfolio project. No private employer code, customer data, or invented production claim. No public service is deployed.
